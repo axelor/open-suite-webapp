@@ -21,7 +21,7 @@ allprojects {
   apply plugin: 'eclipse'
 
   group = 'com.axelor.apps'
-  version = '9.2.2'
+  version = '9.2.3'
 
   java {
     toolchain {
